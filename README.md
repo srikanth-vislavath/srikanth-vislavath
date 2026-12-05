@@ -4,7 +4,7 @@
 
 I turn manual reporting into dashboards leaders run the business on. 8 years across sales operations, business operations and BI, most recently at ServiceNow with GTM, Customer Success and Delivery teams. I agree the KPI definitions first, model them once in Power BI and Snowflake, take them through UAT to adoption, and now connect them to AI through MCP and Claude.
 
-🌐 **Portfolio:** [srikanth-vislavath.github.io](https://srikanth-vislavath.github.io) · 💼 **LinkedIn:** [srikanth-vislavath-29795914b](https://www.linkedin.com/in/srikanth-vislavath-29795914b/) · 📧 srikanth.vislavath2026@gmail.com
+🌐 **Portfolio:** [srikanth-vislavath.github.io](https://srikanth-vislavath.github.io) · 🐙 **GitHub:** [srikanth-vislavath](https://github.com/srikanth-vislavath) · 💼 **LinkedIn:** [srikanth-vislavath-29795914b](https://www.linkedin.com/in/srikanth-vislavath-29795914b/) · 📧 srikanth.vislavath2026@gmail.com
 
 ---
 
@@ -20,7 +20,7 @@ I turn manual reporting into dashboards leaders run the business on. 8 years acr
 ### 🏆 Measured results
 
 - ⏱️ Weekly manual reporting: **23 hrs → under 2 hrs** (Power BI + Snowflake)
-- 🎓 AI certification completion: **16% → 98%** with an automated adoption tracker
+- 🎓 Org-wide AI training adoption: **28% → 100%** with an automated adoption tracker
 - 📈 Weekly GTM forecast prep: **2 hrs → 5 min**
 - 🧹 CRM data quality: **61% → 89%** across four regions
 
