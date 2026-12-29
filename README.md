@@ -17,6 +17,23 @@ I turn manual reporting into dashboards leaders run the business on. 8 years acr
 | **HR & workforce analytics** | Resource Management · Training & Certification | Headcount, utilisation, certification completion |
 | **Renewal & customer analytics** | Renewal Summary & Forecast · Package Adoption · Learning Credits · Customer Success Platform | GRR, NRR, cRPO, downsell & loss |
 
+### 🧭 Personal project: Sri's Insights Hub
+
+A Power BI app that follows one fictional company from the first lead to the final payment: **17 dashboards, 111 pages and 426 explained KPIs across 7 departments**. All data is sample data, and nothing comes from an employer.
+
+| Area | Dashboards |
+|---|---|
+| **Sales** | Sales Compensation · Sales Operations · Quote to Cash · Territory and Quota Planning · Renewals and Retention · Data Analytics |
+| **Delivery and finance** | Customer Success · Project Delivery · IT Service Management · Finance and Recurring Revenue |
+| **Marketing and people** | Marketing · HR Resource Management · Training and Certifications · AI Tools and Credits |
+| **Start and career** | Introduction · Resume · Career and Companies |
+
+- **Linked data:** the same customer and employee IDs everywhere, so sales closed, orders and invoices add up to the same total
+- **Documented:** BRD, FRD, KPI dictionary, technical design, test cases and user guide for 15 of the dashboards
+- **Built with:** Power BI (PBIP), DAX, Power Query and Python, with Claude to speed up the build and the documents
+
+➡️ [See it on my portfolio](https://srikanth-vislavath.github.io/#hub)
+
 ### 🏆 Measured results
 
 - ⏱️ Weekly manual reporting: **23 hrs → under 2 hrs** (Power BI + Snowflake)
@@ -27,7 +44,7 @@ I turn manual reporting into dashboards leaders run the business on. 8 years acr
 ### 🛠️ Toolkit
 
 **BI:** Power BI (DAX, Power Query, semantic models, RLS) · ServiceNow Platform & Performance Analytics · Excel & VBA  
-**Data:** Snowflake SQL · dbt · ETL/ELT · Azure Data Factory · Fabric · Python (basics)  
+**Data:** Snowflake SQL · dbt · ETL/ELT · Azure Data Factory · Microsoft Fabric (learning) · Python (basics)  
 **Business analysis:** Requirements · TRDs · as-is / to-be mapping · gap analysis · UAT · KPI frameworks  
 **Platforms & AI:** ServiceNow (CSA) · Salesforce · Dynamics 365 · HubSpot · Power Automate · MCP · Claude
 
@@ -37,6 +54,7 @@ ServiceNow CSA (2026) · Microsoft PL-300 Power BI Data Analyst (2025) · Lean S
 
 ### 🔭 Currently
 
+- Learning Microsoft Fabric by rebuilding my Quote to Cash dashboard on a lakehouse
 - Building an MQL → SQL marketing funnel dashboard
 - Connecting governed semantic models to AI assistants over MCP
 - Open to **BI, Business Analyst, Sales Operations and Business Operations** roles
